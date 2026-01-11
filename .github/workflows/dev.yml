@@ -20,6 +20,8 @@ jobs:
         run: npm install
       - name: lint *.js
         run: npm run eslint
+      - name: biome lint
+        run: npm run biome:lint
       - name: lint *.md
         run: npm run markdownlint
       - name: format code

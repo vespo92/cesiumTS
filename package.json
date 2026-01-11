@@ -64,6 +64,7 @@
     "@vespo/cesium-widgets": "workspace:*"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.3.11",
     "@cesium/eslint-config": "^12.0.0",
     "@playwright/test": "^1.41.1",
     "@types/dompurify": "^3.0.0",
@@ -142,6 +143,12 @@
     "build-docs": "gulp buildDocs",
     "build-docs-watch": "gulp buildDocsWatch",
     "eslint": "eslint \"./**/*.*js\" \"./**/*.*ts*\" \"./**/*.html\" --cache --quiet",
+    "biome": "biome check --write .",
+    "biome:check": "biome check .",
+    "biome:lint": "biome lint .",
+    "biome:format": "biome format --write .",
+    "biome:format-check": "biome format .",
+    "biome:ci": "biome ci .",
     "make-zip": "gulp -f gulpfile.makezip.js makeZip",
     "markdownlint": "markdownlint \"**/*.md\"",
     "release": "gulp release",

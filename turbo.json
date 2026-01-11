@@ -13,6 +13,14 @@
     "lint": {
       "dependsOn": ["^build"]
     },
+    "biome": {
+      "cache": true,
+      "inputs": ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx", "**/*.json", "**/*.css"]
+    },
+    "biome:check": {
+      "cache": true,
+      "inputs": ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx", "**/*.json", "**/*.css"]
+    },
     "typecheck": {
       "dependsOn": ["^build"],
       "outputs": []

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.11/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": [
+      "packages/engine/Source/Core/**/*.ts",
+      "packages/engine/Source/DataSources/**/*.ts",
+      "packages/engine/Source/Renderer/**/*.ts",
+      "packages/engine/Source/Scene/**/*.ts",
+      "packages/widgets/Source/*.ts",
+      "packages/widgets/Source/Animation/**/*.ts",
+      "packages/widgets/Source/BaseLayerPicker/**/*.ts",
+      "packages/widgets/Source/Cesium3DTilesInspector/**/*.ts",
+      "packages/widgets/Source/CesiumInspector/**/*.ts",
+      "packages/widgets/Source/CesiumWidget/**/*.ts",
+      "packages/widgets/Source/FullscreenButton/**/*.ts",
+      "packages/widgets/Source/Geocoder/**/*.ts",
+      "packages/widgets/Source/HomeButton/**/*.ts",
+      "packages/widgets/Source/InfoBox/**/*.ts",
+      "packages/widgets/Source/NavigationHelpButton/**/*.ts",
+      "packages/widgets/Source/PerformanceWatchdog/**/*.ts",
+      "packages/widgets/Source/ProjectionPicker/**/*.ts",
+      "packages/widgets/Source/SceneModePicker/**/*.ts",
+      "packages/widgets/Source/SelectionIndicator/**/*.ts",
+      "packages/widgets/Source/Timeline/**/*.ts",
+      "packages/widgets/Source/Viewer/**/*.ts",
+      "packages/widgets/Source/VRButton/**/*.ts",
+      "packages/widgets/Source/VoxelInspector/**/*.ts",
+      "packages/sandcastle/src/**/*.ts",
+      "packages/sandcastle/src/**/*.tsx",
+      "packages/cesium-react/src/**/*.ts",
+      "packages/cesium-react/src/**/*.tsx",
+      "packages/cesium-react/*.ts",
+      "scripts/**/*.ts",
+      "gulpfile*.ts",
+      "eslint.config.ts",
+      "server.ts"
+    ]
+  },
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": {
+          "level": "off"
+        }
+      }
+    }
+  },
+  "formatter": {
+    "enabled": false
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "correctness": {
+        "noUnusedVariables": "off",
+        "noUnusedImports": "off",
+        "noUnusedFunctionParameters": "off",
+        "useExhaustiveDependencies": "off",
+        "useHookAtTopLevel": "off",
+        "noUndeclaredVariables": "off",
+        "noInvalidUseBeforeDeclaration": "off",
+        "noPrecisionLoss": "off",
+        "useParseIntRadix": "off",
+        "noInnerDeclarations": "off",
+        "noSelfAssign": "off",
+        "noEmptyCharacterClassInRegex": "off"
+      },
+      "suspicious": {
+        "noExplicitAny": "off",
+        "noArrayIndexKey": "off",
+        "noAssignInExpressions": "off",
+        "noDoubleEquals": "off",
+        "noImplicitAnyLet": "off",
+        "noConfusingVoidType": "off",
+        "noFallthroughSwitchClause": "off",
+        "noGlobalIsNan": "off",
+        "noGlobalIsFinite": "off",
+        "noPrototypeBuiltins": "off",
+        "useAdjacentOverloadSignatures": "off",
+        "useIsArray": "off",
+        "useIterableCallbackReturn": "off",
+        "noUselessEscapeInString": "off",
+        "noShadowRestrictedNames": "off",
+        "noSelfCompare": "off",
+        "noRedeclare": "off",
+        "noTemplateCurlyInString": "off",
+        "noTsIgnore": "off",
+        "useDefaultSwitchClauseLast": "off",
+        "noRedundantUseStrict": "off",
+        "noControlCharactersInRegex": "off",
+        "noGlobalAssign": "off",
+        "noFunctionAssign": "off"
+      },
+      "style": {
+        "noNonNullAssertion": "off",
+        "useConst": "off",
+        "noUselessElse": "off",
+        "noParameterAssign": "off",
+        "useSingleVarDeclarator": "off",
+        "noUnusedTemplateLiteral": "off",
+        "useNodejsImportProtocol": "off",
+        "useExponentiationOperator": "off",
+        "useImportType": "off",
+        "useTemplate": "off",
+        "useArrayLiterals": "off"
+      },
+      "complexity": {
+        "noForEach": "off",
+        "useLiteralKeys": "off",
+        "noBannedTypes": "off",
+        "noUselessSwitchCase": "off",
+        "noUselessCatch": "off",
+        "noUselessConstructor": "off",
+        "noUselessThisAlias": "off",
+        "noUselessTernary": "off",
+        "noStaticOnlyClass": "off",
+        "useOptionalChain": "off",
+        "useArrowFunction": "off",
+        "noUselessEscapeInRegex": "off",
+        "useNumericLiterals": "off",
+        "noCommaOperator": "off",
+        "noArguments": "off",
+        "useIndexOf": "off",
+        "noUselessFragments": "off",
+        "noExtraBooleanCast": "off",
+        "useRegexLiterals": "off",
+        "noUselessUndefinedInitialization": "off",
+        "noUselessLoneBlockStatements": "off"
+      },
+      "performance": {
+        "noAccumulatingSpread": "off",
+        "noDelete": "off"
+      },
+      "security": {
+        "noDangerouslySetInnerHtml": "off"
+      },
+      "a11y": {
+        "recommended": false
+      }
+    }
+  },
+  "css": {
+    "linter": {
+      "enabled": false
+    }
+  },
+  "json": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["packages/sandcastle/**/*.tsx", "packages/cesium-react/**/*.tsx"],
+      "linter": {
+        "rules": {
+          "a11y": {
+            "recommended": false
+          }
+        }
+      }
+    }
+  ]
+}
